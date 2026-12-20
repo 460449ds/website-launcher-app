@@ -1,0 +1,15 @@
+{
+ "name": "Digital Marketing India",
+ "short_name": "DMI",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#0B2A5B",
+ "icons": [
+  {
+   "src": "/assets/logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

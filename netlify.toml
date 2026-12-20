@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "https://www.digitalmarketingindia.online/*"
+  to = "https://digitalmarketingindia.online/:splat"
+  status = 301
+  force = true
